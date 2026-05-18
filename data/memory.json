@@ -1,0 +1,34 @@
+{
+  "history": [
+    {
+      "timestamp": "2026-05-07T13:33:39.516590",
+      "input": "i am having a panic attack i don't know what to do",
+      "emotion": "panic",
+      "response": "You're safe right now, I promise. Breathe in for 4, hold for 4, out for 4, and focus on that breath. I'm right here with you, okay?"
+    },
+    {
+      "timestamp": "2026-05-07T13:36:46.340589",
+      "input": "idk maybe becoz of exam",
+      "emotion": "anxious",
+      "response": "Exams can be super stressful, and it's no wonder you're feeling anxious about it. Your mind's probably racing with all the what-ifs and studying you still want to do. Right now, take a sec to breathe "
+    },
+    {
+      "timestamp": "2026-05-07T13:40:08.736758",
+      "input": "idk what i am feeling right now ?",
+      "emotion": "sad",
+      "response": "That sounds really tough and confusing - it's like you're in this haze and can't quite put your finger on what's going on. It makes total sense that you're feeling overwhelmed, and it's okay to not ha"
+    },
+    {
+      "timestamp": "2026-05-07T22:52:49.627391",
+      "input": "i am having a panic attack",
+      "emotion": "panic",
+      "response": "You're safe, this will pass. Breathe in for 4, hold for 4, out for 4, feel your breath. I'm right here with you, okay?"
+    },
+    {
+      "timestamp": "2026-05-08T19:39:01.374430",
+      "input": "i am feeling kind of panic attack types idkwhat to do ?",
+      "emotion": "panic",
+      "response": "You're safe, this will pass. Breathe in for 4, hold for 4, out for 4, feel your breath. I'm right here with you, okay?"
+    }
+  ]
+}
